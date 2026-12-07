@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Casa di Roma | Cardápio italiano</title>
+  <meta name="description" content="Conheça o cardápio da Casa di Roma, com entradas italianas, massas frescas, sobremesas e carta de vinhos.">
+  <meta name="theme-color" content="#4a111a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Casa di Roma | Cardápio italiano">
+  <meta property="og:description" content="Massas frescas, receitas de tradição e o calor de uma trattoria italiana. Veja o cardápio.">
+  <meta property="og:image" content="https://casa-di-roma-zaqv1.netlify.app/img/lasagna.jpg">
+  <meta property="og:image:alt" content="Lasagna alla Bolognese da Casa di Roma">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#filtros">Pular para o cardápio</a>
+  <header class="hero">
+    <img class="hero-photo" src="img/lasagna.jpg" width="1024" height="576" alt="Lasagna alla Bolognese em um prato de cerâmica" fetchpriority="high">
+    <div class="wrap hero-content">
+      <div class="hero-brand"><img src="img/favicon.svg" width="46" height="46" alt=""><span>Cucina italiana</span></div>
+      <h1 id="restaurant">Casa <em>di Roma</em></h1>
+      <p id="phrase">Receitas de tradição, feitas com calma e servidas com o calor de casa.</p>
+      <div id="hero-badges" class="hero-badges"></div>
+      <a class="button button-gold" href="#filtros">Ver cardápio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+    </div>
+  </header>
+
+  <section class="wrap picks" id="picks" aria-labelledby="picks-title" hidden>
+    <div class="section-heading">
+      <h2 id="picks-title">Sugestões da casa</h2>
+      <div class="rail-controls" aria-label="Navegar pelas sugestões">
+        <button type="button" class="icon-button" id="rail-prev" aria-label="Sugestão anterior">‹</button>
+        <button type="button" class="icon-button" id="rail-next" aria-label="Próxima sugestão">›</button>
+      </div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </section>
+
+  <div class="wrap" id="menu-warning" hidden><p class="notice" role="status">Estamos mostrando uma cópia do cardápio. Os preços e a disponibilidade podem ter mudado.</p></div>
+  <noscript><p class="wrap notice">Ative o JavaScript no navegador para consultar o cardápio.</p></noscript>
+
+  <div class="bar" id="filtros" tabindex="-1">
+    <div class="wrap filter-row">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input type="search" id="query" aria-label="Buscar prato ou ingrediente" placeholder="Buscar prato ou ingrediente">
+      </label>
+      <button type="button" class="chip" id="veg" aria-pressed="false">Vegetarianos</button>
+      <button type="button" class="chip" id="fav" aria-pressed="false">Favoritos</button>
+    </div>
+    <nav class="wrap tabs" id="tabs" aria-label="Categorias"></nav>
+  </div>
+
+  <main class="wrap" id="menu" aria-label="Cardápio"></main>
+  <p id="empty" class="wrap empty" role="status" hidden>Nenhum prato encontrado. Tente outro termo ou desative os filtros.</p>
+  <footer>
+    <img src="img/logo.svg" width="240" height="80" id="footer-brand" alt="Casa di Roma">
+    <p>Valores em reais. Avise nossa equipe sobre alergias ou restrições alimentares.</p>
+  </footer>
+
+  <button type="button" class="cartbar" id="cartbar" hidden>
+    <span class="cart-count" id="cart-count">0</span><span>Meu pedido</span><strong id="cart-total"></strong>
+  </button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <dialog id="dish-dialog" aria-labelledby="dish-name">
+    <div class="dialog-image" id="dish-photo"></div>
+    <button type="button" class="icon-button close" data-close aria-label="Fechar detalhes do prato" autofocus>×</button>
+    <div class="dialog-body">
+      <div class="tags" id="dish-tags"></div>
+      <h2 id="dish-name"></h2>
+      <p class="dish-description" id="dish-description"></p>
+      <div class="pair" id="dish-pair" hidden></div>
+      <div class="quantity-row" id="dish-actions">
+        <div class="quantity">
+          <button type="button" class="icon-button" id="dish-minus" aria-label="Diminuir quantidade">−</button>
+          <output id="dish-qty" aria-label="Quantidade">1</output>
+          <button type="button" class="icon-button" id="dish-plus" aria-label="Aumentar quantidade">+</button>
+        </div>
+        <button type="button" class="button" id="dish-add"><span>Adicionar</span><strong id="dish-subtotal"></strong></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <button type="button" class="icon-button close" data-close aria-label="Fechar revisão do pedido">×</button>
+    <form class="dialog-body" id="cart-form">
+      <h2 id="cart-title" tabindex="-1" autofocus>Meu pedido</h2>
+      <ul class="order-list" id="cart-list"></ul>
+      <p id="cart-empty" class="notice" hidden>Seu pedido está vazio.</p>
+      <label class="table-field">Número da mesa <input id="table" type="number" min="1" step="1" inputmode="numeric" placeholder="Ex. 12"></label>
+      <div class="total"><span>Total</span><strong id="review-total"></strong></div>
+      <button type="submit" class="button full" id="show-order">Mostrar ao garçom</button>
+      <button type="button" class="button button-outline full" id="clear-cart">Limpar pedido</button>
+      <p class="order-note">Lista de apoio. Nenhum pedido é enviado e não há pagamento pelo cardápio.</p>
+    </form>
+  </dialog>
+
+  <dialog id="waiter-dialog" class="waiter" aria-labelledby="waiter-table">
+    <div class="dialog-body">
+      <h2 id="waiter-table" tabindex="-1" autofocus></h2>
+      <ul class="order-list" id="waiter-list"></ul>
+      <div class="total"><span>Total</span><strong id="waiter-total"></strong></div>
+      <p class="order-note">Lista de apoio. Nenhum pedido é enviado e não há pagamento pelo cardápio.</p>
+      <button type="button" class="button button-gold full" id="back-to-cart">Voltar ao meu pedido</button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a111a">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Editar cardápio | Casa di Roma</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <main class="wrap admin">
+    <a href="index.html">← Voltar ao cardápio</a>
+    <h1>Editar cardápio</h1>
+    <p class="notice"><strong>Painel de demonstração, sem login.</strong> As alterações ficam nesta página até você baixar o arquivo e substituir o cardápio publicado.</p>
+    <p>Abra uma categoria e selecione um prato. Quando terminar, baixe o arquivo atualizado.</p>
+    <noscript><p class="notice">Ative o JavaScript para usar o editor.</p></noscript>
+    <form id="editor">
+      <div class="admin-toolbar">
+        <button class="button" id="download-menu" type="submit" disabled>Baixar cardapio.json</button>
+        <button class="button button-outline" id="open-menu" type="button">Abrir cardapio.json</button>
+        <input id="import-menu" type="file" accept=".json,application/json" aria-label="Selecionar o arquivo cardapio.json" hidden>
+      </div>
+      <p id="admin-status" role="status">Carregando o cardápio…</p>
+      <div id="categories"></div>
+    </form>
+  </main>
+</body>
+</html>

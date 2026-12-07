@@ -1,0 +1,253 @@
+{
+  "restaurante": "Casa di Roma",
+  "frase": "Receitas de tradição, feitas com calma e servidas com o calor de casa.",
+  "hero": {
+    "imagem": "img/lasagna.jpg",
+    "alt": "Lasagna alla Bolognese em um prato de cerâmica",
+    "selos": [
+      "Aberto hoje · 12h às 23h",
+      "Massas frescas",
+      "Carta de vinhos"
+    ]
+  },
+  "categorias": [
+    {
+      "id": "entradas",
+      "nome": "Entradas",
+      "subtitulo": "Para abrir o apetite",
+      "harmoniza": "Taça de vinho",
+      "itens": [
+        {
+          "id": "1",
+          "nome": "Bruschetta Tradizionale",
+          "descricao": "Pão italiano tostado com tomate maduro, manjericão fresco, alho e azeite extravirgem.",
+          "preco": 18,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/bruschetta.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "2",
+          "nome": "Antipasto della Casa",
+          "descricao": "Seleção de frios, queijos, azeitonas e legumes grelhados, ao estilo da casa.",
+          "preco": 29,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "Para dividir",
+          "imagem": "img/antipasto.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "3",
+          "nome": "Caprese Italiana",
+          "descricao": "Tomate, muçarela de búfala e manjericão, finalizados com azeite e redução de balsâmico.",
+          "preco": 24,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/caprese.jpg",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "massas",
+      "nome": "Massas",
+      "subtitulo": "Frescas, feitas na hora",
+      "harmoniza": "Taça de vinho",
+      "itens": [
+        {
+          "id": "4",
+          "nome": "Spaghetti al Sugo",
+          "descricao": "Espaguete com molho de tomate italiano cozido lentamente, manjericão e parmesão.",
+          "preco": 32,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/spaghetti.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "5",
+          "nome": "Fettuccine Alfredo",
+          "descricao": "Fettuccine envolvido em molho cremoso de manteiga, creme e parmesão.",
+          "preco": 38,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/fettuccine.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "6",
+          "nome": "Lasagna alla Bolognese",
+          "descricao": "Camadas de massa fresca, ragù à bolonhesa, bechamel e queijos gratinados.",
+          "preco": 42,
+          "vegetariano": false,
+          "selo": "Clássico da casa",
+          "destaque": "Clássico da casa",
+          "imagem": "img/lasagna.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "7",
+          "nome": "Ravioli di Ricotta",
+          "descricao": "Ravióli recheado de ricota e ervas, com manteiga dourada e sálvia.",
+          "preco": 40,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/ravioli.jpg",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "principais",
+      "nome": "Pratos principais",
+      "subtitulo": "Para quem chegou com fome",
+      "harmoniza": "Taça de vinho",
+      "itens": [
+        {
+          "id": "8",
+          "nome": "Risotto ai Funghi",
+          "descricao": "Arroz arbóreo cremoso com mix de cogumelos, vinho branco e parmesão.",
+          "preco": 44,
+          "vegetariano": true,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/risotto.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "9",
+          "nome": "Pollo alla Parmigiana",
+          "descricao": "Filé de frango empanado, molho de tomate e muçarela gratinada.",
+          "preco": 46,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/pollo.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "10",
+          "nome": "Filetto al Vino",
+          "descricao": "Filé mignon grelhado ao molho de vinho tinto, acompanhado de batatas rústicas.",
+          "preco": 54,
+          "vegetariano": false,
+          "selo": "Sugestão do chef",
+          "destaque": "Sugestão do chef",
+          "imagem": "img/filetto.jpg",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "sobremesas",
+      "nome": "Sobremesas",
+      "subtitulo": "O final feliz",
+      "harmoniza": "Café expresso",
+      "itens": [
+        {
+          "id": "11",
+          "nome": "Tiramisù",
+          "descricao": "Camadas de biscoito champanhe, café, creme de mascarpone e cacau.",
+          "preco": 19,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/tiramisu.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "12",
+          "nome": "Panna Cotta ai Frutti Rossi",
+          "descricao": "Creme de baunilha aveludado com calda de frutas vermelhas.",
+          "preco": 18,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/pannacotta.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "13",
+          "nome": "Gelato Artigianale",
+          "descricao": "Sorvete artesanal italiano, uma bola do sabor do dia.",
+          "preco": 16,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/gelato.jpg",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "nome": "Bebidas",
+      "subtitulo": "Para acompanhar",
+      "harmoniza": "",
+      "itens": [
+        {
+          "id": "14",
+          "nome": "Água mineral",
+          "descricao": "Com ou sem gás.",
+          "preco": 5,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/agua.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "15",
+          "nome": "Refrigerante",
+          "descricao": "Lata 350 ml.",
+          "preco": 7,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/refrigerante.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "16",
+          "nome": "Suco natural",
+          "descricao": "Sabor do dia, feito na hora.",
+          "preco": 9,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/suco.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "17",
+          "nome": "Taça de vinho",
+          "descricao": "Tinto ou branco da casa.",
+          "preco": 18,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/vinho.jpg",
+          "disponivel": true
+        },
+        {
+          "id": "18",
+          "nome": "Café expresso",
+          "descricao": "Grão italiano, encorpado e aromático.",
+          "preco": 6,
+          "vegetariano": false,
+          "selo": "",
+          "destaque": "",
+          "imagem": "img/espresso.jpg",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

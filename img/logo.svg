@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80" role="img" aria-labelledby="title">
+  <title id="title">Casa di Roma</title>
+  <rect width="240" height="80" rx="16" fill="#4a111a"/>
+  <g fill="none" stroke="#c9a15a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 58V37a16 16 0 0 1 32 0v21M30 58V38a8 8 0 0 1 16 0v20M16 58h44M18 48h8m24 0h8"/>
+  </g>
+  <text x="71" y="49" fill="#c9a15a" font-family="Lexend, system-ui, sans-serif" font-size="24" font-weight="600">Casa di Roma</text>
+</svg>
