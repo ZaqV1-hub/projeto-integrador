@@ -2,6 +2,8 @@
 
 Cardápio de um restaurante fictício para o Projeto Integrador da UNICSUL. Os clientes montam uma lista no próprio navegador e mostram a tela ao garçom. O site não envia pedidos nem recebe pagamentos.
 
+[Abrir o cardápio](https://zaqv1-hub.github.io/projeto-integrador/) · [Abrir o painel de edição](https://zaqv1-hub.github.io/projeto-integrador/admin.html)
+
 ## Atualizar o cardápio
 
 1. **Abra o painel.** Acrescente `/admin.html` ao endereço do site. Se abriu o painel direto pelo computador, clique em **Abrir cardapio.json** e escolha o arquivo da pasta do site. O painel é uma demonstração sem login e só gera arquivos para baixar.
@@ -9,16 +11,16 @@ Cardápio de um restaurante fictício para o Projeto Integrador da UNICSUL. Os c
 3. **Adicione um prato.** Abra a categoria e clique em **Adicionar prato**. Preencha o nome, o preço e a descrição. Marque **Vegetariano**, se for o caso. Para mostrar o prato no carrossel, preencha **Destaque nas sugestões**, por exemplo, `Sugestão do chef`.
 4. **Troque uma foto.** Coloque a foto nova na pasta `img`, de preferência em JPG ou WebP, com cerca de 1280 × 720 pixels e até 150 KB. No painel, escreva o caminho em **Caminho da foto**, por exemplo, `img/lasagna-nova.jpg`. Se deixar o campo vazio, aparecerá um desenho de prato.
 5. **Marque um prato indisponível.** Selecione **Indisponível hoje**. O prato continua visível, com um aviso. Desmarque quando ele voltar.
-6. **Salve e publique a mudança.** Clique em **Baixar cardapio.json**. Substitua o arquivo antigo na branch `main` do GitHub. O nome precisa ser exatamente `cardapio.json`, sem `(1)` ou `.txt`. Envie também as fotos novas para a pasta `img`. A Netlify publica as alterações dessa branch automaticamente quando o repositório está conectado. Abra o cardápio e confira o resultado.
+6. **Salve e publique a mudança.** Clique em **Baixar cardapio.json**. Substitua o arquivo antigo na branch `main` do GitHub. O nome precisa ser exatamente `cardapio.json`, sem `(1)` ou `.txt`. Envie também as fotos novas para a pasta `img`. O GitHub Pages publica as alterações da `main` automaticamente. Depois que a publicação aparecer como concluída na aba **Actions**, abra o cardápio e confira o resultado.
 
-## Publicar na Netlify
+## Publicar no GitHub Pages
 
-1. No [painel da Netlify](https://app.netlify.com/), escolha **Add new project → Import an existing project** e selecione o repositório no GitHub.
-2. Selecione a branch `main`, deixe **Build command** vazio e use `.` em **Publish directory**. O arquivo `netlify.toml` já define essa pasta.
-3. Clique em **Deploy**. Quando a publicação terminar, abra a URL HTTPS do site e confira também a página `/admin.html`.
-4. Se mudar o domínio do cardápio, atualize o endereço completo de `og:image` no `index.html` e gere um novo QR Code.
+1. No repositório, abra **Settings → Pages**.
+2. Em **Source**, selecione **Deploy from a branch**. Escolha a branch `main` e a pasta `/(root)` e clique em **Save**. O arquivo `.nojekyll` mantém a publicação dos arquivos estáticos sem compilação.
+3. Quando a publicação terminar, abra o endereço público indicado em **Pages** e confira também a página `/admin.html`.
+4. Se mudar o endereço do cardápio, atualize o endereço completo de `og:image` no `index.html` e gere um novo QR Code.
 
-Consulte o [guia da Netlify para conectar um repositório](https://docs.netlify.com/manage/projects/add-new-project/#import-from-an-existing-repository).
+Consulte o [guia de publicação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Criar e imprimir o QR Code
 
